@@ -1,4 +1,4 @@
-QamarDeen is an Islamic Activity Tracker. Similar to fitness or diet trackers, it aims help improve consistent Islamic behaviors by allowing you to track them throughout the day. QamarDeen tracks the following activities: Prayers, Quran, Charity, and Fasting.
+QamarDeen is an Islamic Activity Tracker. Similar to fitness or diet trackers, it aims help improve consistent Islamic behaviors by allowing you to track them throughout the day. QamarDeen tracks the following activities: Prayers, Quran, Charity, and Fasting. In addition QamarDeen has a statistics feature that displays graphs of the tracked activities over time.
 
 ## Prayers ##
 

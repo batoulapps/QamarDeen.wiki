@@ -4,6 +4,5 @@
   - [[Model|model]]
   - [[Local Notifications|local-notifications]]
   - [[Apple Watch|applewatch]]
-    + [[Complications|complications]]
   - [[Dependencies|dependencies]]
   - [[Localization|localization]]

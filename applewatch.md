@@ -1,0 +1,1 @@
+QamarDeen does not currently have an Apple Watch app, but a potential future feature could be a companion watch app that allows you to quickly enter an activity for the current day.

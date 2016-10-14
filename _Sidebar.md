@@ -8,3 +8,4 @@
     + [[Glance|glance]]
     + [[Complications|complications]]
   - [[Dependencies|dependencies]]
+  - [[Localization|localization]]

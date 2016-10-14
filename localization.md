@@ -1,0 +1,1 @@
+All user visible strings in the app should be wrapped with the NSLocalizedString function. At a minimum we will have full localization of English and Arabic. Other localization contributions will be happily accepted.

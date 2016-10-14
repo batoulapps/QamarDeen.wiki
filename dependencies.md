@@ -1,0 +1,1 @@
+At this time QamarDeen has no dependencies. As dependencies are added they will be listed here along with the explanation of what they are being used for and what version is being included.

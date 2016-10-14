@@ -1,5 +1,5 @@
 + [[Spec|app-spec]]
-  - UI Design
-  - Model
-  - Networking
-  - Dependencies
+  - [[UI Design|ui-design]]
+  - [[Model|model]]
+  - [[Networking|networking]]
+  - [[Dependencies|dependencies]]

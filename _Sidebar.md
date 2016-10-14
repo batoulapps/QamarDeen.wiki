@@ -1,4 +1,4 @@
-+ Spec
++ [Spec][app-spec]
   - UI Design
   - Model
   - Networking

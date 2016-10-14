@@ -1,4 +1,5 @@
 + [[Spec|app-spec]]
+  - [[User Features|user-features]]
   - [[UI Design|ui-design]]
   - [[Model|model]]
   - [[Local Notifications|local-notifications]]

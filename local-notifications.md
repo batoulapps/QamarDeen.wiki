@@ -1,0 +1,1 @@
+Local notifications can be turned on by the user to remind them to enter in their latest activities. The time for the notification can be set by the user in the app's settings.
